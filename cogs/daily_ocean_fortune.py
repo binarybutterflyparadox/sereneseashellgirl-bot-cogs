@@ -1,5 +1,7 @@
-from discord.ext import commands
 import random
+
+import discord
+from discord.ext import commands
 
 class DailyOceanFortune(commands.Cog):
     def __init__(self, bot: commands.Bot):
