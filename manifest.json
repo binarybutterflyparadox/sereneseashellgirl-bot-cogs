@@ -24,6 +24,20 @@
     "enabled": true,
     "model": "@cf/qwen/qwen2.5-coder-32b-instruct",
     "created_at": "2026-12-19T04:18:08.496192+00:00",
+    "github_url": "https://github.com/binarybutterflyparadox/sereneseashellgirl-bot-cogs/blob/main/cogs/daily_ocean_fortune.py",
+    "attempts": 1
+  },
+  {
+    "name": "cozy_journal_prompt",
+    "title": "Cozy Journal Prompt",
+    "description": "Offers a gentle daily writing prompt with a \u201cWrite\u201d button that opens a modal for users to share their reflections, all wrapped in a calm seashell\u2011themed embed.",
+    "commands": [
+      "journal_prompt"
+    ],
+    "file": "cozy_journal_prompt.py",
+    "enabled": true,
+    "model": "@cf/openai/gpt-oss-120b",
+    "created_at": "2026-12-19T04:52:55.958725+00:00",
     "github_url": null,
     "attempts": 1
   }
