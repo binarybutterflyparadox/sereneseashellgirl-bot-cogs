@@ -1,0 +1,16 @@
+[
+  {
+    "name": "daily_cozy_compliment",
+    "title": "Daily Compliment Bottle",
+    "description": "Receive a warm, personalized compliment each day to start your morning on a positive note.",
+    "commands": [
+      "daily_compliment"
+    ],
+    "file": "daily_cozy_compliment.py",
+    "enabled": true,
+    "model": "@cf/qwen/qwen2.5-coder-32b-instruct",
+    "created_at": "2026-12-19T04:07:27.376132+00:00",
+    "github_url": null,
+    "attempts": 1
+  }
+]
