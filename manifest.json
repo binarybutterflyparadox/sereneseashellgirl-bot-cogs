@@ -95,6 +95,20 @@
     "enabled": true,
     "model": "@cf/openai/gpt-oss-120b",
     "created_at": "2026-12-19T05:26:44.985684+00:00",
+    "github_url": "https://github.com/binarybutterflyparadox/sereneseashellgirl-bot-cogs/blob/main/cogs/cozy_tea_brew.py",
+    "attempts": 1
+  },
+  {
+    "name": "cozy_shoreline_stories",
+    "title": "Seaside Storyteller",
+    "description": "Delivers a short, soothing seaside story to start the day, with a button to request another gentle tale.",
+    "commands": [
+      "shoreline_story"
+    ],
+    "file": "cozy_shoreline_stories.py",
+    "enabled": true,
+    "model": "@cf/openai/gpt-oss-120b",
+    "created_at": "2026-12-19T05:46:04.163923+00:00",
     "github_url": null,
     "attempts": 1
   }
