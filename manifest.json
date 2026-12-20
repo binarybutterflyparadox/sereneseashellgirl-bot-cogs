@@ -109,7 +109,21 @@
     "enabled": true,
     "model": "@cf/openai/gpt-oss-120b",
     "created_at": "2026-12-19T05:46:04.163923+00:00",
-    "github_url": null,
+    "github_url": "https://github.com/binarybutterflyparadox/sereneseashellgirl-bot-cogs/blob/main/cogs/cozy_shoreline_stories.py",
     "attempts": 1
+  },
+  {
+    "name": "cozy_wave_focus",
+    "title": "Gentle Focus Timer",
+    "description": "Offers a calming, ocean\u2011inspired focus timer with pause, resume, and cancel buttons, perfect for slow, mindful work sessions.",
+    "commands": [
+      "wave_focus"
+    ],
+    "file": "cozy_wave_focus.py",
+    "enabled": true,
+    "model": "cloudflare:@cf/openai/gpt-oss-120b",
+    "created_at": "2026-12-20T15:53:59.981752+00:00",
+    "github_url": null,
+    "attempts": 2
   }
 ]
